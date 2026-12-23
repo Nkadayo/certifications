@@ -9,6 +9,12 @@ This repository showcases my completed certifications, professional learning and
 
 ### Artificial Intelligence
 
+#### 1. Agents 
+- **Issuing Organisation:** Hugging Face
+- **Field:** Artificial Intelligence
+- **Focus:** Creating AI Agents from scratch that utilise tools, LLMs and APIs for tasks.
+
+
 #### 1. AI Fluency
 - **Issuing Organisation:** Anthropic
 - **Field:** Artificial Intelligence
