@@ -15,12 +15,12 @@ This repository showcases my completed certifications, professional learning and
 - **Focus:** Creating AI Agents from scratch that utilise tools, LLMs and APIs for tasks.
 
 
-#### 1. AI Fluency
+#### 2. AI Fluency
 - **Issuing Organisation:** Anthropic
 - **Field:** Artificial Intelligence
 - **Focus:** AI fluency and understanding how to work effectively with AI.
 
-#### 2. AI Foundations
+#### 3. AI Foundations
 - **Issuing Organisation:** OpenAI
 - **Field:** Artificial Intelligence
 - **Focus:** Foundational knowledge of Artificial Intelligence.
@@ -29,7 +29,7 @@ This repository showcases my completed certifications, professional learning and
 
 ### Software Development & Version Control
 
-#### 3. Git Fundamentals
+#### 4. Git Fundamentals
 - **Issuing Organisation:** GitMastery
 - **Field:** Software Development and Version Control
 - **Skills:** Git repositories, commits, branching, merging, remote repositories and collaboration.
